@@ -1,0 +1,19 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    padding-top: 40px;
+  }
+  
+  #compass-container {
+    margin: 20px auto;
+    width: 150px;
+    height: 150px;
+    position: relative;
+  }
+  
+  #arrow {
+    width: 100%;
+    transform-origin: 50% 50%;
+    transition: transform 0.2s ease;
+  }
+  
